@@ -1,0 +1,77 @@
+defaults:
+  style: >
+      Flat vector editorial illustration with a prominent grainy, chalk-pastel 
+      texture overlaid on the entire image. The style is lineless, relying on 
+      color blocking and soft, textured shading to define forms, similar to the 
+      aesthetic in reference [style]. The color palette is muted and 
+      desaturated. If present, furniture and decor are mid-century modern. 
+      The overall mood is calm, cozy, and approachable. 
+      Do not include any borders; the image MUST take up the full frame.
+
+images:
+  - name: pinnacle-of-success
+    description:
+      Draw a picture of [hadley] hiking up a mountain. The mountain should be
+      tall and imposing and Hadley should be really struggling to make it to the 
+      top.
+    n: 2
+  - name: pit-of-success
+    description:
+      Draw a picture of [hadley] tripping in to a hole. Just prior to tripping
+      he was walking on the sidewalk. Make him look a bit surprised.
+    n: 2
+
+  - name: just-typing-r-code
+    description: 
+      Draw a picture of [hadley] "just typing R code", i.e. standing up
+      and miming frantic typing with his fingers
+    n: 3
+
+  - name: star-background
+    description:
+      Draw a very dark blue background with a scattering of colourful
+      hex shaped "stars". The stars should be small and the overall 
+      look compatible with use as a background with text overlaid on top.
+    n: 2
+
+  - name: tools-are-levers
+    description:
+      Draw a picture of [hadley] using a very long lever to lift a very
+      heavy object
+    n: 2
+  
+  - name: tool-addiction
+    prev: >
+      [hadley] in a garage working on an engine, with piles of unfinished
+      engines in the background. Give it light hoarder vibes
+    description: >-
+      redraw [bananarama/world-on-fire-1] with the garage door closed.
+    n: 1
+
+  - name: world-on-fire
+    description: >-
+      Zoom out from [bananarama/tool-addiction-1], redrawing it as if the man
+      is working in a garage with the garage door open. In the background ufos 
+      should be beaming up cows and blasting buildings apart. Make it look like
+      a disaster scene where the man is blithely ignoring the disaaster that's
+      happening all around him.
+    n: 2
+  
+  - name: field-of-dreams
+    description:
+      Draw the field of dreams baseball field. It should be completely empty.
+
+  - name: conclusions
+    description:
+      Generate a two panel picture. On the left draw [hadley] sobbing into 
+      his hands, really try to capture a sense of existential dread. On the 
+      right draw him dancing with a robot.
+    n: 2
+
+  - name: ope-cliff
+    description: >
+      A robot squeezing past [Hadley] saying "Ope, just gonna squeeze right 
+      by ya". The robot is Minnesotan, wearing a vest with a duck on it and 
+      and a witnter hat. Hadley is standing on the edge of a cliff looking 
+      anxious/afraid. He is in between the robot and cliff.
+    n: 5
