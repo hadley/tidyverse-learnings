@@ -1,3 +1,4 @@
 open-issues-cache.rds
 *.pdf
 bananarama/
+!1-scipy.pdf

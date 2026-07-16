@@ -75,3 +75,8 @@ images:
       and a witnter hat. Hadley is standing on the edge of a cliff looking 
       anxious/afraid. He is in between the robot and cliff.
     n: 5
+
+  - name: claude-code
+    description: >
+      Draw a picture of [claude] working at a computer.
+    n: 2

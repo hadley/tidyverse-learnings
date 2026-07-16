@@ -79,6 +79,7 @@ per_package <- raw |>
 
 ggplot(per_package, aes(date, open, colour = package)) +
   geom_step() +
+  scale_x_date(minor_breaks = "1 month") + 
   labs(
     x = NULL,
     y = "Open issues",
@@ -89,6 +90,7 @@ ggsave("open-issues.pdf", width = 13.33 / 2, height = 7.5 / 2)
 
 ggplot(per_package, aes(date, open, colour = package)) +
   geom_hline(yintercept = 25, colour = "white", linewidth = 2) +
+  scale_x_date(minor_breaks = "1 month") + 
   geom_step() +
   labs(
     x = NULL,
