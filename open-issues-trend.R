@@ -87,6 +87,17 @@ ggplot(per_package, aes(date, open, colour = package)) +
   theme(legend.position = "bottom")
 ggsave("open-issues.pdf", width = 13.33 / 2, height = 7.5 / 2)
 
+ggplot(per_package, aes(date, open, colour = package)) +
+  geom_hline(yintercept = 25, colour = "white", linewidth = 2) +
+  geom_step() +
+  labs(
+    x = NULL,
+    y = "Open issues",
+    colour = NULL
+  ) + 
+  theme(legend.position = "bottom")
+ggsave("open-issues-vline.pdf", width = 13.33 / 2, height = 7.5 / 2)
+
 per_package |> 
   summarise(total_open = sum(open), .by  = date) |>
   ggplot(aes(date, total_open)) +
